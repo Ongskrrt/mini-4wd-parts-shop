@@ -1,0 +1,9 @@
+{
+  "appId": "com.mini4wd.partsshop",
+  "appName": "Mini 4WD Parts Shop",
+  "webDir": "www",
+  "server": {
+    "url": "https://REPLACE-WITH-YOUR-RAILWAY-URL.up.railway.app",
+    "cleartext": false
+  }
+}

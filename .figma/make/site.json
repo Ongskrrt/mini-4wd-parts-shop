@@ -1,0 +1,10 @@
+{
+  "description": "Shop Mini 4WD cars, parts, and upgrades with searchable categories, stock updates, checkout, digital receipts, and order tracking for racers and hobbyists.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
