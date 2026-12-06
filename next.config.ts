@@ -32,8 +32,7 @@ const nextConfig: NextConfig = {
   },
   output: 'standalone',
   images: {
-    loader: 'custom',
-    loaderFile: './figma-image-loader.ts',
+    unoptimized: true,
   },
   // Don't block publishing or preview deploys on errors if the emitted JS is valid
   typescript: {
