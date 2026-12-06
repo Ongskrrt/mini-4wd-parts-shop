@@ -1,6 +1,6 @@
 import path from 'path'
 import { buildFigmaConfig } from '@payloadcms/figma'
-import { postgresAdapter } from '@payloadcms/db-postgres'
+import { mongooseAdapter } from '@payloadcms/db-mongodb'
 import { mcpPlugin } from '@payloadcms/plugin-mcp'
 import { en as adminLanguage } from '@payloadcms/translations/languages/en'
 import { fileURLToPath } from 'url'
@@ -15,7 +15,7 @@ const dirname = path.dirname(filename)
 
 export default buildFigmaConfig({
   secret: process.env.PAYLOAD_SECRET || '',
-  db: postgresAdapter({ pool: { connectionString: process.env.DATABASE_URL } }),
+  db: mongooseAdapter({ url: process.env.DATABASE_URL || ""}),
   admin: {
     user: Admins.slug,
     constrainWidth: true,
