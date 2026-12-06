@@ -3,7 +3,7 @@
   "appName": "Mini 4WD Parts Shop",
   "webDir": "www",
   "server": {
-    "url": "https://REPLACE-WITH-YOUR-RAILWAY-URL.up.railway.app",
+    "url": "https://mini-4wd-parts-shop.vercel.app",
     "cleartext": false
   }
 }
