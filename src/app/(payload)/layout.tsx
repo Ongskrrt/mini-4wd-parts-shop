@@ -30,6 +30,10 @@ const serverFunction: ServerFunctionClient = async function (args) {
 const Layout = ({ children }: Args) => (
   <RootLayout config={config} importMap={importMap} serverFunction={serverFunction}>
     {children}
+    <div style={{position:'fixed',right:12,bottom:80,zIndex:9999,display:'flex',gap:8}}>
+      <a href="/staff" style={{background:'#101f39',color:'#fff',padding:'10px 14px',borderRadius:999,fontWeight:700,fontSize:14,textDecoration:'none'}}>Staff</a>
+      <a href="/" style={{background:'#d90016',color:'#fff',padding:'10px 14px',borderRadius:999,fontWeight:700,fontSize:14,textDecoration:'none'}}>Shop</a>
+    </div>
   </RootLayout>
 )
 
