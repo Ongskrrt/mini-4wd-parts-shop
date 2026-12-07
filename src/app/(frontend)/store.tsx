@@ -14,7 +14,8 @@ function Icon({name,size=20}:{name:string;size?:number}){return <svg aria-hidden
 const catIcons=['wheel','wheel','motor','gear','car','car','wheel','gear','motor','bolt','gear','flag','bolt','box','car']
 function Art({part,category}:{part?:Part;category?:string}){
  const [failed,setFailed]=useState(false)
- const image=typeof part?.image==='object'?part.image?.url:null
+ const demo=(category??part?.category)?'/products/'+(category??part?.category??'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.svg':null
+ const image=(typeof part?.image==='object'?part.image?.url:null)||demo
  const c=category??part?.category??''
  return image&&!failed?<Image src={image} alt={category?'':part?.name??c} fill loading="eager" sizes={category?'136px':'(max-width: 640px) 50vw, 300px'} className="object-contain p-3" onError={()=>setFailed(true)}/>:<span className="flex items-center justify-center rounded-2xl bg-[#e8eff8] p-3 text-[#005bac]"><Icon name={catIcons[categories.indexOf(c)]??'box'} size={part&&!category?68:27}/></span>
 }
